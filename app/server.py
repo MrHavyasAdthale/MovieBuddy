@@ -47,7 +47,7 @@ def warmup_runtime() -> dict[str, Any]:
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    warmup_runtime()
+    # Bind 0.0.0.0:$PORT immediately on Render; FastEmbed loads lazily on first request.
     yield
 
 
