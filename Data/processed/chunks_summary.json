@@ -1,0 +1,18 @@
+{
+  "strategy": "1-document-per-title (entity-level) using search_text + separated primitive metadata",
+  "total_chunks": 3000,
+  "unique_ids": 3000,
+  "char_length_stats": {
+    "min": 77,
+    "median": 405,
+    "p95": 718,
+    "max": 1103,
+    "avg": 423.9
+  },
+  "word_length_stats": {
+    "min": 10,
+    "max": 184,
+    "avg": 65.3
+  },
+  "output_file": "chunks.json"
+}

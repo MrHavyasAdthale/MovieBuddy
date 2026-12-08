@@ -1,0 +1,27 @@
+{
+  "row_counts": {
+    "Titles": 3000,
+    "Where to watch": 8886,
+    "Data dictionary": 46,
+    "Sources and credits": 5
+  },
+  "unique_title_ids_in_titles": 3000,
+  "unique_title_ids_with_watch_options": 3000,
+  "certification_distribution": {
+    "UA": 542,
+    "U/A 13+": 163,
+    "Unknown": 1226,
+    "A": 309,
+    "U": 497,
+    "U/A 7+": 33,
+    "U/A 16+": 230
+  },
+  "output_files": [
+    "titles_cleaned.json",
+    "where_to_watch_cleaned.json",
+    "where_to_watch_by_title.json",
+    "data_dictionary.json",
+    "sources_and_credits.json",
+    "cleaning_summary.json"
+  ]
+}
